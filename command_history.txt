@@ -1,0 +1,79 @@
+    1  sudo apt update 
+    2  sudo apt upgrade -y
+    3  sudo apt install neofetch
+    4  pwd
+    5  ls -la
+    6  cd ~
+    7  cd /
+    8  cd~
+    9  cd ~
+   10  mkdir -p LinuxLab/ {Documents, Pictures, Downloads, Activities}
+   11  mkdir Linux/Activities/{Actvity1,Activity2,Activtiy3}
+   12  ls -la
+   13  rm -rf LinuxLab
+   14  mkdir -p LinuxLab/{Documents,Pictures,Downloads,Activities}
+   15  mkdir -p LinuxLab/Activities/{Activity1,Activity2,Activity3}
+   16  ls -la LinuxLab
+   17  ls -la LinuxLab/Activities
+   18  cd LinuxLab/Documents
+   19  touch notes.txt linux.txt commands.txt
+   20  ls -la
+   21  cp linux.txt ../Activites/
+   22  cp linux.txt/Activities/
+   23  cp linux.txt ../Activities/
+   24  mv commands.txt basic_commands.txt
+   25  mv notes.txt ../Downloads/
+   26  ls -la
+   27  ls -la ../Activities
+   28  ls -la ../Downloads
+   29  cd ../Downloads
+   30  echo "Linux is an open-source operating system. Learning Linux improves command-line skills." > notes.txt
+   31  cat notes.txt
+   32  more notes.txt
+   33  less notes.txt
+   34  head notes.txt
+   35  tail notees.txt
+   36  tail notes.txt
+   37  cd ~/LinuxLab
+   38  find . -name "notes.txt"
+   39  grep "Linux" Downloads/notes.txt
+   40  ls -l Downloads/notes.txt
+   41  chmod 600 Downloads/notes.txt
+   42  ls -l Downloads/notes.txt
+   43  whoami
+   44  hostname
+   45  date
+   46  df --h
+   47  df -h
+   48  free -h
+   49  ps aux
+   50  rmdir Activities/Activity3
+   51  rm Activites/linux.txt
+   52  rm Activities/linux.txt
+   53  cd ~
+   54  rm -r LinuxLab
+   55  ls -la
+   56  mkdir -p Projects/{Web,Mobile,Database}
+   57  touch Projects/Web/{index.html,style.css,script.js}
+   58  find Projects
+   59  tar -czvf projects_backup.tar.gz Projects
+   60  mkdir RestoreProjects
+   61  tar -xzvf projects_backup.tar.gz -C RestorePorjects
+   62  tar -xzvf projects_backup.tar.gz -C RestoreProjects
+   63  ls -la RestoreProjects/Projects
+   64  history
+   65  cd /workspace/CC22
+   66  cd /workspaces/CC22
+   67  git status
+   68  git add .
+   69  git add Leano_Angelina_LinuxLab/
+   70  ls -la
+   71  mkdir Leano_Angelina_LinuxLab
+   72  cd /workspaces/CC22
+   73  git add Leano_Angelina_LinuxLab/
+   74  git commit -m "Add Linux Basic Commands Lab screenshots"
+   75  git push origin main
+   76  git add .
+   77  git commit -m "Add Linux Basic Commands Lab screenshots and PDF"
+   78  git push origin main
+   79  history > command_history.txt
