@@ -1,0 +1,4 @@
+INFO: System started
+ERROR: Failed to connect to database
+WARNING: High memory usage
+FATAL: Error 404 service failed

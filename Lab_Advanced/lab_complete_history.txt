@@ -1,0 +1,84 @@
+    1  sudo apt update && sudo apt upgrade -y
+    2  mkdir Lab_Advanced
+    3  cd LAb_Advanced
+    4  Lab_Advanced
+    5  cd Lab_Advanced
+    6  cat /etc/passwd > user.txt
+    7  cut -d: -f1 user.txt | sort
+    8  wc -l /etc/passwd
+    9  sed 's/bash/custom_shell/g'
+   10  mkdir Lab_Advanced
+   11  cd Lab_Advanced
+   12  cat /etc/passwd > user.txt
+   13  cut -d: -f1 user.txt | sort
+   14  wc -l< /etc/passwd
+   15  sed"s/bash/custom_shell/g" user.txt
+   16  sed 's/bash/custom_shell/g'user.txt
+   17  ps -ef
+   18  sleep 300 &
+   19  jobs
+   20  fg %1
+   21  sleep 60
+   22  bg
+   23  kill <PID>
+   24  .
+   25  sudo apt update && sudo apt upgrade
+   26  mkdir Lab_Advanced
+   27  cd Lab_Advanced
+   28  cat /etc/passwd > user.txt
+   29  cut -d: -f1 user.txt | sort
+   30  we -l < /etc/passwd
+   31  sed 's/bash/custom_shell/g'users.txt
+   32  ps -ef
+   33  sleep 300 &
+   34  jobs
+   35  fg %1
+   36  sleep 60
+   37  bg
+   38  jobs -l
+   39  kill -9  12643
+   40  jobs
+   41  sudo journalct1 -mn20
+   42  sudo journalctl -n20
+   43  tail -n 20 /var/log/syslog
+   44  ls -la /var/log
+   45  echo -e "INFO: System started\nERROR: Failed to connect to database\nWARNING: High memory usage\nFATAL: Error 404 service failed" > simulated_syslog.log
+   46  tail -n 20 simulated_syslog.log | grep -iE 'error|failed' > system_errors.log
+   47  ps -ef
+   48  sudo journalctl -n 20
+   49  sudo journalct -n 100 | grep -iE 'error|failed' > system_errors.log
+   50  echo -e "INFO: System started\nERROR: Failed to connect to database\nWARNING: High memory usage\nFATAL: Error 404 service failed" > simulated_syslog.log
+   51  tail -n 20 simulated_syslog.log | grep -iE 'error|failed' > system_errors.log
+   52  cat system_errors.log
+   53  top
+   54  df -h
+   55  free -m
+   56  touch confidential.txt
+   57  chmod 750 confidential.txt
+   58  ls -l confidential.txt
+   59  mkdir Shared_Folder
+   60  chmod +t Shared_Folder
+   61  ls -ld Shared_Folder
+   62  ip a
+   63  ping -c 4 8.8.8.8
+   64  sudo apt upgrade && sudo apt install -y iputils-ping
+   65  ping -c 4 8.8.8.8
+   66  ip a
+   67  ss -tuln
+   68  curl -I https://www.example.com
+   69  nano sys.monitor.sh
+   70  chmod +x user_audit.sh
+   71  chmod +x ys_monitor.sh
+   72  chmod +x sys_monitor.sh./sys_monitor.sh
+   73  chmod +x sys_monitor.sh
+   74  cd /workspaces/CC22?Lab_Advanced
+   75  cd /workspaces/CC22/Lab_Advanced
+   76  rm -rf sys_monitor.sh sys.monitor.sh
+   77  nano sys_monitor.sh
+   78  chmod +x sys_monitor.sh
+   79  ./sys_monitor.sh
+   80  cat daily_report.log
+   81  nano user_audit.sh
+   82  chmod +x user_audit.sh
+   83  cat daily_report.log
+   84  history > lab_complete_history.txt
